@@ -1,6 +1,6 @@
 {
     "name": "Invoice Margin COG Report",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1",
     "category": "Accounting/Accounting",
     "summary": "Analyze invoice revenue, booked COGS, margin and margin percentage",
     "description": """
@@ -22,7 +22,6 @@ margin percentage, customers, products, invoices, refunds, filters and totals.
         "views/invoice_margin_report_menu.xml",
     ],
     "images": [
-        "static/description/banner.gif",
         "static/description/banner.png",
     ],
     "installable": True,
