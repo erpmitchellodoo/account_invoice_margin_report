@@ -4,7 +4,7 @@
         <field name="name">Invoice Margin</field>
         <field name="tag">account_report</field>
         <field name="path">invoice-margin</field>
-        <field name="context" eval="{'report_id': ref('account_invoice_margin_report.invoice_margin_report')}"/>
+        <field name="context" eval="{'report_id': ref('account_invoice_margin_cog_report.invoice_margin_report')}"/>
     </record>
 
     <menuitem id="menu_invoice_margin_report"

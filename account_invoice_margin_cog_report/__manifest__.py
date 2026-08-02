@@ -1,5 +1,5 @@
 {
-    "name": "Invoice Margin Report",
+    "name": "Invoice Margin COG Report",
     "version": "19.0.1.0.0",
     "category": "Accounting/Accounting",
     "summary": "Analyze invoice revenue, booked COGS, margin and margin percentage",
