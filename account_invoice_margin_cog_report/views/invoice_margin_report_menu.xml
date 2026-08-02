@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_invoice_margin_report" model="ir.actions.client">
+        <field name="name">Invoice Margin</field>
+        <field name="tag">account_report</field>
+        <field name="path">invoice-margin</field>
+        <field name="context" eval="{'report_id': ref('account_invoice_margin_cog_report.invoice_margin_report')}"/>
+    </record>
+
+    <menuitem id="menu_invoice_margin_report"
+              name="Invoice Margin"
+              action="action_invoice_margin_report"
+              parent="account.account_reports_legal_statements_menu"
+              sequence="40"
+              groups="account.group_account_readonly,account.group_account_basic"/>
+</odoo>
