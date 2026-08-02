@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo auto_sequence="1">
+    <record id="invoice_margin_report" model="account.report">
+        <field name="name">Invoice Margin</field>
+        <field name="filter_date_range" eval="True"/>
+        <field name="filter_show_draft" eval="True"/>
+        <field name="filter_journals" eval="True"/>
+        <field name="filter_partner" eval="True"/>
+        <field name="filter_period_comparison" eval="False"/>
+        <field name="filter_multi_company">selector</field>
+        <field name="default_opening_date_filter">this_year</field>
+        <field name="search_bar" eval="True"/>
+        <field name="custom_handler_model_id" ref="model_account_invoice_margin_report_handler"/>
+        <field name="column_ids">
+            <record id="invoice_margin_column_date" model="account.report.column">
+                <field name="name">Invoice Date</field>
+                <field name="expression_label">invoice_date</field>
+                <field name="figure_type">date</field>
+                <field name="sortable" eval="True"/>
+            </record>
+            <record id="invoice_margin_column_invoice" model="account.report.column">
+                <field name="name">Invoice</field>
+                <field name="expression_label">invoice_number</field>
+                <field name="figure_type">string</field>
+            </record>
+            <record id="invoice_margin_column_customer" model="account.report.column">
+                <field name="name">Customer</field>
+                <field name="expression_label">customer</field>
+                <field name="figure_type">string</field>
+            </record>
+            <record id="invoice_margin_column_product" model="account.report.column">
+                <field name="name">Product</field>
+                <field name="expression_label">product</field>
+                <field name="figure_type">string</field>
+            </record>
+            <record id="invoice_margin_column_quantity" model="account.report.column">
+                <field name="name">Quantity</field>
+                <field name="expression_label">quantity</field>
+                <field name="figure_type">float</field>
+            </record>
+            <record id="invoice_margin_column_invoice_amount" model="account.report.column">
+                <field name="name">Invoice Amount</field>
+                <field name="expression_label">invoice_amount</field>
+                <field name="sortable" eval="True"/>
+            </record>
+            <record id="invoice_margin_column_cogs" model="account.report.column">
+                <field name="name">COGS Amount</field>
+                <field name="expression_label">cogs_amount</field>
+                <field name="sortable" eval="True"/>
+            </record>
+            <record id="invoice_margin_column_margin" model="account.report.column">
+                <field name="name">Margin Amount</field>
+                <field name="expression_label">margin_amount</field>
+                <field name="sortable" eval="True"/>
+            </record>
+            <record id="invoice_margin_column_margin_percentage" model="account.report.column">
+                <field name="name">Margin %</field>
+                <field name="expression_label">margin_percentage</field>
+                <field name="figure_type">percentage</field>
+                <field name="sortable" eval="True"/>
+            </record>
+        </field>
+    </record>
+</odoo>
